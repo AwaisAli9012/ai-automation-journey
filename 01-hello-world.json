@@ -1,0 +1,64 @@
+{
+  "name": "01-hello-world",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "5dd18eb3-02a4-48b5-aa14-a5f064092bc0",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9f1be0c3-a570-497f-9fa0-9b8948bf8c45",
+              "name": "status",
+              "value": "Automation engine is live!",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        208,
+        0
+      ],
+      "id": "13cab2c2-4ae4-43f9-b944-b6b79650a1c3",
+      "name": "Edit Fields"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "c6b300bc-f63c-4f5e-8909-30f51a7c42a8",
+  "meta": {
+    "instanceId": "5fe4f261bae302246b7fb1af29e90d725d70f49f4db8fcc72d0d4a157d3933fe"
+  },
+  "id": "DR0RcjTxcVvP1817",
+  "tags": []
+}
